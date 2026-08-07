@@ -1,0 +1,287 @@
+
+*** Running vivado
+    with args -log processor.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source processor.tcl
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sat Jul 18 21:38:49 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source processor.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental /home/blank/stuff/fpga_labs/lab4/lab4.srcs/utils_1/imports/synth_1/ALU.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/blank/stuff/fpga_labs/lab4/lab4.srcs/utils_1/imports/synth_1/ALU.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top processor -part xc7z020clg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1087400
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2107.969 ; gain = 471.359 ; free physical = 287 ; free virtual = 7389
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-9448] extra semicolon in $unit (global) scope [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:4]
+INFO: [Synth 8-6157] synthesizing module 'processor' [/home/blank/stuff/fpga_labs/lab3/codes/processor.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'control_unit' [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:1]
+	Parameter AD_LINES bound to: 32'sb00000000000000000000000000010000 
+	Parameter DATA_LINES bound to: 32'sb00000000000000000000000000001000 
+INFO: [Synth 8-226] default block is never used [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:99]
+INFO: [Synth 8-226] default block is never used [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:102]
+INFO: [Synth 8-226] default block is never used [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:115]
+INFO: [Synth 8-226] default block is never used [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:117]
+INFO: [Synth 8-6155] done synthesizing module 'control_unit' (0#1) [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'register_bank' [/home/blank/stuff/fpga_labs/lab2/codes/register_bank.sv:1]
+	Parameter NO_REGISTERS bound to: 32'sb00000000000000000000000000001000 
+	Parameter DATA_LINES bound to: 32'sb00000000000000000000000000001000 
+INFO: [Synth 8-6155] done synthesizing module 'register_bank' (0#1) [/home/blank/stuff/fpga_labs/lab2/codes/register_bank.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [/home/blank/stuff/fpga_labs/lab2/codes/alu.v:1]
+INFO: [Synth 8-6157] synthesizing module 'bit8adder' [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:27]
+INFO: [Synth 8-6157] synthesizing module 'bit4adder' [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:13]
+INFO: [Synth 8-6157] synthesizing module 'fulladder' [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:6]
+INFO: [Synth 8-6157] synthesizing module 'half_adder' [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'half_adder' (0#1) [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'fulladder' (0#1) [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bit4adder' (0#1) [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'bit8adder' (0#1) [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:27]
+INFO: [Synth 8-6157] synthesizing module 'bit8subtractor' [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:39]
+INFO: [Synth 8-6155] done synthesizing module 'bit8subtractor' (0#1) [/home/blank/stuff/fpga_labs/lab2/codes/8bitAdder.v:39]
+INFO: [Synth 8-6157] synthesizing module 'leftShift' [/home/blank/stuff/fpga_labs/lab2/codes/shifter.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'leftShift' (0#1) [/home/blank/stuff/fpga_labs/lab2/codes/shifter.v:1]
+INFO: [Synth 8-6157] synthesizing module 'rightShift' [/home/blank/stuff/fpga_labs/lab2/codes/shifter.v:14]
+INFO: [Synth 8-6155] done synthesizing module 'rightShift' (0#1) [/home/blank/stuff/fpga_labs/lab2/codes/shifter.v:14]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (0#1) [/home/blank/stuff/fpga_labs/lab2/codes/alu.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'processor' (0#1) [/home/blank/stuff/fpga_labs/lab3/codes/processor.sv:1]
+WARNING: [Synth 8-6014] Unused sequential element flag_register_reg was removed.  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:76]
+WARNING: [Synth 8-7137] Register mem_cs_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:80]
+WARNING: [Synth 8-7137] Register mem_rd_wr_bar_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:81]
+WARNING: [Synth 8-7137] Register reg_cs_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:83]
+WARNING: [Synth 8-7137] Register swp_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:84]
+WARNING: [Synth 8-7137] Register reg_rd_wr_bar_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:85]
+WARNING: [Synth 8-7137] Register reg_alu_db_bar_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:86]
+WARNING: [Synth 8-7137] Register alu_sel_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:87]
+WARNING: [Synth 8-7137] Register addr_bus_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:91]
+WARNING: [Synth 8-7137] Register instruction_type_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:107]
+WARNING: [Synth 8-7137] Register fetch_number_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:113]
+WARNING: [Synth 8-7137] Register store_type_reg in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:119]
+WARNING: [Synth 8-7137] Register reg_sel_reg[1] in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:218]
+WARNING: [Synth 8-7137] Register reg_sel_reg[0] in module control_unit has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/blank/stuff/fpga_labs/lab2/codes/control_unit.sv:218]
+WARNING: [Synth 8-6014] Unused sequential element temp_reg was removed.  [/home/blank/stuff/fpga_labs/lab2/codes/register_bank.sv:27]
+WARNING: [Synth 8-7129] Port acc_in[7] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port acc_in[6] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port acc_in[5] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port acc_in[4] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port acc_in[3] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port acc_in[0] in module control_unit is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2197.906 ; gain = 561.297 ; free physical = 183 ; free virtual = 7299
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2203.844 ; gain = 567.234 ; free physical = 179 ; free virtual = 7295
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2203.844 ; gain = 567.234 ; free physical = 171 ; free virtual = 7288
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 2219.859 ; gain = 583.250 ; free physical = 152 ; free virtual = 7270
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   16 Bit       Adders := 1     
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 64    
++---XORs : 
+	                8 Bit    Wide XORs := 4     
++---Registers : 
+	               16 Bit    Registers := 3     
+	                8 Bit    Registers := 10    
+	                4 Bit    Registers := 1     
+	                3 Bit    Registers := 3     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 4     
+	   6 Input   32 Bit        Muxes := 2     
+	   2 Input   16 Bit        Muxes := 3     
+	   6 Input   16 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 25    
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 5     
+	   6 Input    4 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 4     
+	   6 Input    3 Bit        Muxes := 1     
+	   4 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 67    
+	   4 Input    1 Bit        Muxes := 11    
+	   6 Input    1 Bit        Muxes := 15    
+	  14 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port acc_in[7] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port acc_in[6] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port acc_in[5] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port acc_in[4] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port acc_in[3] in module control_unit is either unconnected or has no load
+WARNING: [Synth 8-7129] Port acc_in[0] in module control_unit is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:30 ; elapsed = 00:00:30 . Memory (MB): peak = 2481.328 ; gain = 844.719 ; free physical = 177 ; free virtual = 7029
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:30 ; elapsed = 00:00:30 . Memory (MB): peak = 2481.328 ; gain = 844.719 ; free physical = 177 ; free virtual = 7029
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:30 ; elapsed = 00:00:30 . Memory (MB): peak = 2481.328 ; gain = 844.719 ; free physical = 161 ; free virtual = 7014
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:38 ; elapsed = 00:00:38 . Memory (MB): peak = 2563.141 ; gain = 926.531 ; free physical = 225 ; free virtual = 6999
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:38 ; elapsed = 00:00:38 . Memory (MB): peak = 2563.141 ; gain = 926.531 ; free physical = 225 ; free virtual = 6999
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:38 ; elapsed = 00:00:38 . Memory (MB): peak = 2563.141 ; gain = 926.531 ; free physical = 225 ; free virtual = 6999
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:38 ; elapsed = 00:00:38 . Memory (MB): peak = 2563.141 ; gain = 926.531 ; free physical = 225 ; free virtual = 6999
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:38 ; elapsed = 00:00:38 . Memory (MB): peak = 2563.141 ; gain = 926.531 ; free physical = 225 ; free virtual = 6999
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:38 ; elapsed = 00:00:38 . Memory (MB): peak = 2563.141 ; gain = 926.531 ; free physical = 225 ; free virtual = 6999
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     4|
+|3     |LUT1   |     1|
+|4     |LUT2   |    14|
+|5     |LUT3   |    57|
+|6     |LUT4   |    40|
+|7     |LUT5   |   106|
+|8     |LUT6   |   102|
+|9     |MUXF7  |    26|
+|10    |FDCE   |    42|
+|11    |FDRE   |   112|
+|12    |IBUF   |     2|
+|13    |IOBUF  |     8|
+|14    |OBUF   |    18|
++------+-------+------+
+
+Report Instance Areas: 
++------+------------+--------------+------+
+|      |Instance    |Module        |Cells |
++------+------------+--------------+------+
+|1     |top         |              |   533|
+|2     |  alu       |ALU           |    19|
+|3     |  cu        |control_unit  |   203|
+|4     |  registers |register_bank |   282|
++------+------------+--------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:38 ; elapsed = 00:00:38 . Memory (MB): peak = 2563.141 ; gain = 926.531 ; free physical = 225 ; free virtual = 6999
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 28 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:38 ; elapsed = 00:00:38 . Memory (MB): peak = 2563.141 ; gain = 926.531 ; free physical = 225 ; free virtual = 6999
+Synthesis Optimization Complete : Time (s): cpu = 00:00:38 ; elapsed = 00:00:38 . Memory (MB): peak = 2563.148 ; gain = 926.531 ; free physical = 225 ; free virtual = 6999
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2578.016 ; gain = 0.000 ; free physical = 251 ; free virtual = 6996
+INFO: [Netlist 29-17] Analyzing 38 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 6 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2722.629 ; gain = 0.000 ; free physical = 393 ; free virtual = 7038
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 8 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 8 instances
+
+Synth Design complete | Checksum: 2e6e303a
+INFO: [Common 17-83] Releasing license: Synthesis
+42 Infos, 28 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:50 ; elapsed = 00:00:44 . Memory (MB): peak = 2722.664 ; gain = 1086.055 ; free physical = 392 ; free virtual = 7037
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1907.022; main = 1874.139; forked = 283.844
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3475.598; main = 2722.633; forked = 994.266
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2746.641 ; gain = 0.000 ; free physical = 392 ; free virtual = 7037
+INFO: [Common 17-1381] The checkpoint '/home/blank/stuff/fpga_labs/lab4/lab4.runs/synth_1/processor.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file processor_utilization_synth.rpt -pb processor_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Jul 18 21:39:44 2026...

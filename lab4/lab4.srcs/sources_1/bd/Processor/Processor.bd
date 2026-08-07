@@ -1,0 +1,26 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x0",
+      "device": "xc7z020clg484-1",
+      "gen_directory": "../../../../lab4.gen/sources_1/bd/Processor",
+      "name": "Processor",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.2"
+    },
+    "design_tree": {
+      "processor_0": ""
+    },
+    "components": {
+      "processor_0": {
+        "vlnv": "user.org:user:processor:1.0",
+        "ip_revision": "2",
+        "xci_name": "Processor_processor_0_0",
+        "xci_path": "ip/Processor_processor_0_0/Processor_processor_0_0.xci",
+        "inst_hier_path": "processor_0",
+        "has_run_ip_tcl": "true"
+      }
+    }
+  }
+}

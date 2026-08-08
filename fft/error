@@ -1,0 +1,136 @@
+fft.sv:2: error: Function $unit.multiply port real_out is not an input port.
+fft.sv:2:      : Function arguments must be input ports.
+fft.sv:2: error: Function $unit.multiply port img_out is not an input port.
+fft.sv:2:      : Function arguments must be input ports.
+fft.sv:14: sorry: Assignment to an entire array or to an array slice is not yet supported.
+fft.sv:15: sorry: Assignment to an entire array or to an array slice is not yet supported.
+fft.sv:42: sorry: Assignment to an entire array or to an array slice is not yet supported.
+fft.sv:43: sorry: Assignment to an entire array or to an array slice is not yet supported.
+fft.sv:68: sorry: Assignment to an entire array or to an array slice is not yet supported.
+fft.sv:69: sorry: Assignment to an entire array or to an array slice is not yet supported.
+fft.sv:95: sorry: Assignment to an entire array or to an array slice is not yet supported.
+fft.sv:96: sorry: Assignment to an entire array or to an array slice is not yet supported.
+fft.sv:24: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:25: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:26: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:27: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:28: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:29: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:30: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:31: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:33: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:34: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:35: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:36: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:37: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:38: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:39: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:40: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:47: warning: Assinging to a non-integral variable (real_a) cannot be synthesized in an always_comb process.
+fft.sv:47: warning: Assinging to a non-integral variable (img_a) cannot be synthesized in an always_comb process.
+fft.sv:47: warning: Assinging to a non-integral variable (real_b) cannot be synthesized in an always_comb process.
+fft.sv:47: warning: Assinging to a non-integral variable (img_b) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (img_a) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (img_b) cannot be synthesized in an always_comb process.
+fft.sv:2: warning: A non-integral variable (img_out) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (real_a) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (real_b) cannot be synthesized in an always_comb process.
+fft.sv:2: warning: A non-integral variable (real_out) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: user task (multiply) must be automatic to be synthesized in an always_comb process.
+fft.sv:3: warning: Assinging to a non-integral variable (real_out) cannot be synthesized in an always_comb process.
+fft.sv:4: warning: Assinging to a non-integral variable (img_out) cannot be synthesized in an always_comb process.
+fft.sv:47: warning: Assinging to a non-integral variable (X_real_prev) cannot be synthesized in an always_comb process.
+fft.sv:47: warning: Assinging to a non-integral variable (X_img_prev) cannot be synthesized in an always_comb process.
+fft.sv:48: warning: Assinging to a non-integral variable (real_a) cannot be synthesized in an always_comb process.
+fft.sv:48: warning: Assinging to a non-integral variable (img_a) cannot be synthesized in an always_comb process.
+fft.sv:48: warning: Assinging to a non-integral variable (real_b) cannot be synthesized in an always_comb process.
+fft.sv:48: warning: Assinging to a non-integral variable (img_b) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (img_a) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (img_b) cannot be synthesized in an always_comb process.
+fft.sv:2: warning: A non-integral variable (img_out) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (real_a) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (real_b) cannot be synthesized in an always_comb process.
+fft.sv:2: warning: A non-integral variable (real_out) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: user task (multiply) must be automatic to be synthesized in an always_comb process.
+fft.sv:3: warning: Assinging to a non-integral variable (real_out) cannot be synthesized in an always_comb process.
+fft.sv:4: warning: Assinging to a non-integral variable (img_out) cannot be synthesized in an always_comb process.
+fft.sv:48: warning: Assinging to a non-integral variable (X_real_prev) cannot be synthesized in an always_comb process.
+fft.sv:48: warning: Assinging to a non-integral variable (X_img_prev) cannot be synthesized in an always_comb process.
+fft.sv:50: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:51: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:52: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:53: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:54: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:55: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:56: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:57: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:59: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:60: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:61: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:62: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:63: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:64: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:65: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:66: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:73: warning: Assinging to a non-integral variable (real_a) cannot be synthesized in an always_comb process.
+fft.sv:73: warning: Assinging to a non-integral variable (img_a) cannot be synthesized in an always_comb process.
+fft.sv:73: warning: Assinging to a non-integral variable (real_b) cannot be synthesized in an always_comb process.
+fft.sv:73: warning: Assinging to a non-integral variable (img_b) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (img_a) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (img_b) cannot be synthesized in an always_comb process.
+fft.sv:2: warning: A non-integral variable (img_out) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (real_a) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (real_b) cannot be synthesized in an always_comb process.
+fft.sv:2: warning: A non-integral variable (real_out) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: user task (multiply) must be automatic to be synthesized in an always_comb process.
+fft.sv:3: warning: Assinging to a non-integral variable (real_out) cannot be synthesized in an always_comb process.
+fft.sv:4: warning: Assinging to a non-integral variable (img_out) cannot be synthesized in an always_comb process.
+fft.sv:73: warning: Assinging to a non-integral variable (X_real_prev) cannot be synthesized in an always_comb process.
+fft.sv:73: warning: Assinging to a non-integral variable (X_img_prev) cannot be synthesized in an always_comb process.
+fft.sv:74: warning: Assinging to a non-integral variable (real_a) cannot be synthesized in an always_comb process.
+fft.sv:74: warning: Assinging to a non-integral variable (img_a) cannot be synthesized in an always_comb process.
+fft.sv:74: warning: Assinging to a non-integral variable (real_b) cannot be synthesized in an always_comb process.
+fft.sv:74: warning: Assinging to a non-integral variable (img_b) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (img_a) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (img_b) cannot be synthesized in an always_comb process.
+fft.sv:2: warning: A non-integral variable (img_out) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (real_a) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (real_b) cannot be synthesized in an always_comb process.
+fft.sv:2: warning: A non-integral variable (real_out) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: user task (multiply) must be automatic to be synthesized in an always_comb process.
+fft.sv:3: warning: Assinging to a non-integral variable (real_out) cannot be synthesized in an always_comb process.
+fft.sv:4: warning: Assinging to a non-integral variable (img_out) cannot be synthesized in an always_comb process.
+fft.sv:74: warning: Assinging to a non-integral variable (X_real_prev) cannot be synthesized in an always_comb process.
+fft.sv:74: warning: Assinging to a non-integral variable (X_img_prev) cannot be synthesized in an always_comb process.
+fft.sv:75: warning: Assinging to a non-integral variable (real_a) cannot be synthesized in an always_comb process.
+fft.sv:75: warning: Assinging to a non-integral variable (img_a) cannot be synthesized in an always_comb process.
+fft.sv:75: warning: Assinging to a non-integral variable (real_b) cannot be synthesized in an always_comb process.
+fft.sv:75: warning: Assinging to a non-integral variable (img_b) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (img_a) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (img_b) cannot be synthesized in an always_comb process.
+fft.sv:2: warning: A non-integral variable (img_out) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (real_a) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: A non-integral variable (real_b) cannot be synthesized in an always_comb process.
+fft.sv:2: warning: A non-integral variable (real_out) cannot be synthesized in an always_comb process.
+fft.sv:1: warning: user task (multiply) must be automatic to be synthesized in an always_comb process.
+fft.sv:3: warning: Assinging to a non-integral variable (real_out) cannot be synthesized in an always_comb process.
+fft.sv:4: warning: Assinging to a non-integral variable (img_out) cannot be synthesized in an always_comb process.
+fft.sv:75: warning: Assinging to a non-integral variable (X_real_prev) cannot be synthesized in an always_comb process.
+fft.sv:75: warning: Assinging to a non-integral variable (X_img_prev) cannot be synthesized in an always_comb process.
+fft.sv:77: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:78: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:79: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:80: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:81: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:82: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:83: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:84: warning: Assinging to a non-integral variable (X_real) cannot be synthesized in an always_comb process.
+fft.sv:86: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:87: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:88: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:89: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:90: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:91: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:92: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+fft.sv:93: warning: Assinging to a non-integral variable (X_img) cannot be synthesized in an always_comb process.
+10 error(s) during elaboration.
